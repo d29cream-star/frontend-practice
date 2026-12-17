@@ -23,6 +23,9 @@ export default function Header() {
             <a onClick={() => navi("/create")}>회원추가</a>
           </li>
           <li>
+            <a onClick={() => navi("/update")}>회원수정</a>
+          </li>
+          <li>
             <a onClick={() => navi("/delete")}>회원탈퇴</a>
           </li>
           <li>
