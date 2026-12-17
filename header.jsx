@@ -22,6 +22,12 @@ export default function Header() {
           <li>
             <a onClick={() => navi("/create")}>회원추가</a>
           </li>
+          <li>
+            <a onClick={() => navi("/delete")}>회원탈퇴</a>
+          </li>
+          <li>
+            <a onClick={() => navi("/foods")}>부산</a>
+          </li>
         </ul>
       </nav>
     </header>
